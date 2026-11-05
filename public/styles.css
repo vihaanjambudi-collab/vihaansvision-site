@@ -932,3 +932,8 @@ footer p {
 #creations {
   padding-top: 12px;
 }
+
+/* Space between multiple testimonial cards in one section */
+.testimonial-feature + .testimonial-feature {
+  margin-top: 28px;
+}
