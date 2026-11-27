@@ -777,6 +777,11 @@ footer p {
   object-fit: contain;
 }
 
+.event-photo-wide {
+  grid-column: 1 / -1;
+  max-width: 738px;
+}
+
 .class-note {
   margin-top: 18px;
   font-size: 0.96rem;
